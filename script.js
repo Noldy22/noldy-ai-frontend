@@ -3,7 +3,7 @@ const sendButton = document.getElementById('send-button');
 const chatBox = document.getElementById('chat-box');
 
 // --- IMPORTANT: PASTE YOUR CLOUDFLARE WORKER URL HERE ---
-const API_URL = 'YOUR_WORKER_URL_HERE'; 
+const API_URL = 'https://noldy-ai-backend.minjaanold2222.workers.dev'; 
 // Example: const API_URL = 'https://noldy-ai-backend.minjaanold2222.workers.dev';
 
 // Function to add a new message to the chat box
